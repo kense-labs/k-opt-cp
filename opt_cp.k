@@ -1,7 +1,7 @@
 namespace opt_cp;
 
 import std;
-import .internal.core;
+import .internal.opt_cp_core;
 
 struct DomainPair {
     ok:   bool = false,
@@ -23,10 +23,10 @@ fn propagate(x_lo: i64, x_hi: i64, y_lo: i64, y_hi: i64, target: i64) -> DomainP
     if x_lo > x_hi || y_lo > y_hi {
         return DomainPair { ok: false, rc: 1, .. };
     }
-    let nx_lo = core::max_i(x_lo, target - y_hi);
-    let nx_hi = core::min_i(x_hi, target - y_lo);
-    let ny_lo = core::max_i(y_lo, target - nx_hi);
-    let ny_hi = core::min_i(y_hi, target - nx_lo);
+    let nx_lo = opt_cp_core::max_i(x_lo, target - y_hi);
+    let nx_hi = opt_cp_core::min_i(x_hi, target - y_lo);
+    let ny_lo = opt_cp_core::max_i(y_lo, target - nx_hi);
+    let ny_hi = opt_cp_core::min_i(y_hi, target - nx_lo);
     if nx_lo > nx_hi || ny_lo > ny_hi {
         return DomainPair { ok: false, rc: 2, .. };
     }

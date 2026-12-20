@@ -1,4 +1,4 @@
-namespace core;
+namespace opt_cp_core;
 
 import std;
 
