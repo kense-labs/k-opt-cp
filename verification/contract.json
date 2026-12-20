@@ -1,0 +1,8 @@
+{
+  "scope": "有限域约束规划（CP）边界弧一致传播器（x + y = target），收紧变量区间并在域清空时报告不可行。",
+  "domain": "变量初始上下界与和目标值共 32 组状态，验证传播后区间满足精确可达性。",
+  "mutant": [
+    "    if nx_lo > nx_hi || ny_lo > ny_hi {",
+    "    if nx_lo >= nx_hi || ny_lo > ny_hi {"
+  ]
+}
