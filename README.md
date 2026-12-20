@@ -1,6 +1,6 @@
 # k-opt-cp
 
-K1669 · 约束规划 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1669 · 约束规划 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 有限域约束规划（CP）边界弧一致传播器（x + y = target），收紧变量区间并在域清空时报告不可行。
 
@@ -11,7 +11,7 @@ K1669 · 约束规划 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import opt_cp;`：
 
 ```sh
-k add kense-labs/k-opt-cp --version "^0.1.0"
+k add kense-labs/k-opt-cp --version "^0.1.1"
 k lock
 k audit
 ```
