@@ -12,14 +12,14 @@ struct DomainPair {
     y_hi: i64  = 0,
 }
 
-fn cp_diagnostic(rc: i64) -> const u8[:] {
+inline fn cp_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid initial variable domain"; }
     return "domain wipeout: constraint unsatisfiable";
 }
 
 // Arc-consistency propagation for x + y == target
-fn propagate(x_lo: i64, x_hi: i64, y_lo: i64, y_hi: i64, target: i64) -> DomainPair {
+inline fn propagate(x_lo: i64, x_hi: i64, y_lo: i64, y_hi: i64, target: i64) -> DomainPair {
     if x_lo > x_hi || y_lo > y_hi {
         return DomainPair { ok: false, rc: 1, .. };
     }
